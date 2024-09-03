@@ -1,0 +1,4 @@
+*.env
+TODO.*
+config.bat
+node_modules
